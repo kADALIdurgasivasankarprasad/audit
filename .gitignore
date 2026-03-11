@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+*.egg
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Data outputs
+data/output/
+*.xlsx
+*.csv
+
+# Node
+audit/frontend/node_modules/
+
+# Env
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
