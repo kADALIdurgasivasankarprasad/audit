@@ -18,6 +18,7 @@ data/output/
 
 # Node
 audit/frontend/node_modules/
+audit/frontend/dist/
 
 # Env
 .env
